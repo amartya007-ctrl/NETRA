@@ -1,0 +1,119 @@
+/* Removes default browser spacing and uses border-box */
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sets smooth scrolling for the entire page */
+html{
+    scroll-behavior: smooth;
+}
+
+/* Main page styling */
+body{
+    
+    background-color : linear-gradient(to right, #ff7e5f, #feb47b);
+    color : blue;
+    font-family : 'Arial', sans-serif;
+    min-height : 100vh;
+}
+
+/* Aplies the same font to form controls */
+
+button, input, select  {
+    font-family : inherit;
+
+}
+
+
+/* Button Styling */
+
+button{
+    background-color : #4CAF50;
+   border : 0 ;
+   color : white;
+   padding : 12px 20px ;
+   border-radius : 8px ;
+   cursor : pointer ;
+   font-weight : bold ;
+}
+
+/* Button hover effect */
+
+button:hover{
+    background : #45a049;
+}
+
+/*==========================================HEADER SECTION=================================================*/
+
+/* Top navigation bar styling */
+
+.topbar{
+    min-height : 60px ;
+    display : flex ;
+    align-items : center ;
+    justify-content : space-between ;
+    gap: 20px ;
+    padding: 20px 4% ;
+    background : rgb(226, 203, 226) ;
+    border-bottom : 1px solid #ccc ;
+
+}
+
+/* Arrange the logo and project name horizontally */
+
+.brand{
+    display : flex ;
+    align-items : center ;
+    gap : 12px ;
+
+
+}
+
+/* NETRA LOGO STYLING */
+
+.brand-logo{
+    background : palegoldenrod ;
+    border-radius : 10px ;
+    padding : 12px 16px ;
+    font-size : 23 ;
+    font-weight: bold ;
+}
+
+/* Project title and Subtitle */
+
+.brand h1{
+    color : #54a5ff;
+    letter-spacing : 3px ;
+
+
+}
+.brand p{
+    font-size: 9px ;
+    color : #91a8c5 ;
+
+}
+
+/* Navigation menu layout */
+
+nav{
+    display : flex ;
+    gap : 20px ;
+}
+
+/* Navigation link Style */
+
+nav a{
+    color : #aebed3 ;
+    text-decoration: none ;
+    font-size : 13px ;
+
+}
+
+/* Navigation Hover effect */
+
+nav a:hover{
+    color: #54a5ff;
+}
